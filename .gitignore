@@ -1,0 +1,44 @@
+# =========================
+# CMake generated files
+# =========================
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+Makefile2
+*.cmake
+
+# =========================
+# Build directories
+# =========================
+build/
+build-*/
+cmake-build-*/
+
+# =========================
+# Compiled objects & binaries
+# =========================
+*.o
+*.o.d
+*.obj
+*.out
+main
+
+# =========================
+# Runtime output files
+# =========================
+output.txt
+
+# =========================
+# JetBrains / CLion
+# =========================
+.idea/
+*.iml
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+*~
+
